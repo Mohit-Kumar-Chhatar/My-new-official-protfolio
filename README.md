@@ -1,4 +1,4 @@
-# Amresh Bhuyan - Portfolio Website
+# Mohit Kumar Chhatar - Portfolio Website
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
@@ -6,7 +6,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
 ## 🌐 Live Website
-**URL:** [https://amresh.aediax.com](https://amresh.aediax.com)
+**URL:** [https://mohit.aediax.com](https://mohit.aediax.com)
 
 ## 📱 Website Pages
 - **Home:** `/` - Landing page with introduction
@@ -36,7 +36,7 @@
 ```javascript
 {
   "hosting": "Firebase Hosting",
-  "domain": "amresh.aediax.com",
+  "domain": "mohit.aediax.com",
   "ssl": "Automatic by Firebase",
   "cdn": "Firebase CDN",
   "build-tool": "Create React App"
@@ -99,7 +99,7 @@ amresh-portfolio/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/amreshbhuyan/portfolio.git
+git clone https://github.com/mohitkumarchhatar/portfolio.git
 cd portfolio
 ```
 
@@ -111,7 +111,7 @@ npm install
 ### 3. Set Up Environment Variables
 Create `.env` file:
 ```env
-REACT_APP_SITE_URL=https://amresh.aediax.com
+REACT_APP_SITE_URL=https://mohit.aediax.com
 REACT_APP_GA_MEASUREMENT_ID=G-XXXXXXXXXX
 ```
 
@@ -147,11 +147,11 @@ npm run deploy
 
 ### Meta Tags in `index.html`
 ```html
-<title>Amresh Bhuyan | Tech Entrepreneur | Founder & CEO of AediaX</title>
-<meta name="description" content="Amresh Bhuyan is a Tech Entrepreneur, Software Engineer, and Founder & CEO of AediaX Tech Private Limited." />
-<meta property="og:title" content="Amresh Bhuyan | Founder & CEO of AediaX" />
-<meta property="og:url" content="https://amresh.aediax.com" />
-<meta property="og:image" content="https://amresh.aediax.com/og-image.png" />
+<title>Mohit Kumar Chhatar| Tech Entrepreneur | Web Intern of AediaX</title>
+<meta name="description" content="Mohit Kumar Chhatar is a Tech Entrepreneur, Software Engineer, and Web Intern of AediaX Tech Private Limited." />
+<meta property="og:title" content="Mohit Kumar Chhatar | Web Internof AediaX" />
+<meta property="og:url" content="https://mohit.aediax.com" />
+<meta property="og:image" content="https://mohit.aediax.com/og-image.png" />
 ```
 
 ### XML Sitemap Generation
@@ -203,11 +203,11 @@ npm run submit:sitemap
 
 ### Personal Links
 ```markdown
-- **Portfolio:** [https://amresh.aediax.com](https://amresh.aediax.com)
+- **Portfolio:** [https://mohit.aediax.com](https://amresh.aediax.com)
 - **Company:** [https://aediax.com](https://aediax.com)
-- **GitHub:** [https://github.com/amreshbhuyan](https://github.com/amreshbhuyan)
-- **LinkedIn:** [https://linkedin.com/in/amreshbhuyan](https://linkedin.com/in/amreshbhuyan)
-- **Email:** amreshbhuyanone@gmail.com
+- **GitHub:** [https://github.com/mohitkumarchhatar](https://github.com/mohitkumarchhatar)
+- **LinkedIn:** [https://linkedin.com/in/mohitkumarchhatar](https://linkedin.com/in/mohitkumarchhatar)
+- **Email:** mohitchhatar086@gmail.com
 ```
 
 ### Project Links
@@ -235,22 +235,22 @@ npm run submit:sitemap
 
 ## 📝 License
 
-This project is proprietary and owned by Amresh Bhuyan. All rights reserved.
+This project is proprietary and owned by Mohit Kumar Chhatar. All rights reserved.
 
 ## 🤝 Contact
 
 For any queries or collaborations:
 
 ```yaml
-Name: Amresh Bhuyan
-Role: Founder & CEO, AediaX Tech Private Limited
-Email: amreshbhuyanone@gmail.com
-Official: amreshbhuyan@aediax.com
-Phone: +91 78549 98757 (WhatsApp)
-Website: https://amresh.aediax.com
+Name: Mohit Kumar Chhatar
+Role: Web Intern at AediaX Tech Private Limited
+Email: mohitchhatar086@gmail.com
+Official: mohitchhatar@aediax.com
+Phone: +91 70777 83973 (WhatsApp)
+Website: https://mohit.aediax.com
 ```
 
 ---
 
-*Last Updated: January 2024*  
+*Last Updated: January 2026*  
 *Built with ❤️ using React & Firebase*
